@@ -8,7 +8,7 @@
   /* ---------- Constants ---------- */
   var STORE_KEY = "sp365:v1";
   var MSG_CACHE_KEY = "sp365:messages-cache";
-  var MESSAGES_URL = "data/messages.json";
+   var MESSAGES_URL = "messages.json";
   var TOTAL_DAYS = 365;
   var DAY_MS = 86400000;
   // Asia/Riyadh is UTC+3 all year (no daylight saving), so a fixed offset gives
