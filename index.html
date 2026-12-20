@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SOUL POWER 365 – Unique You</title>
+  <meta name="description" content="Not for your phone. For your soul. A new message of positive energy every day for 365 days.">
+  <meta name="theme-color" content="#251B35">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Link previews (WhatsApp etc.). After deploying, you may replace the image path with the full https:// URL. -->
+  <meta property="og:title" content="SOUL POWER 365 – Unique You">
+  <meta property="og:description" content="Not for your phone. For your soul. ✨ رسالة طاقة إيجابية جديدة كل يوم.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.jpg">
+
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Soul Power">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="circuit-bg" aria-hidden="true"></div>
+
+  <div class="app" id="app">
+
+    <!-- Top bar (hidden on welcome + charging) -->
+    <header class="topbar" id="topbar" hidden>
+      <button class="icon-btn" id="btn-about" type="button" aria-label="About / عن الهدية" title="About">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.01"/></svg>
+      </button>
+      <a class="brand" href="#today" aria-label="SOUL POWER 365 – Today">
+        <span class="brand-mark" data-fp="mini"></span>
+        <span class="brand-text"><b>SOUL POWER 365</b><i>Unique You</i></span>
+      </a>
+      <button class="icon-btn" id="btn-sound" type="button" aria-pressed="false" aria-label="Sound off / الصوت مغلق" title="Sound">
+        <svg class="ic-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+        <svg class="ic-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>
+      </button>
+    </header>
+
+    <main id="main" tabindex="-1">
+
+      <!-- ============ WELCOME / ABOUT ============ -->
+      <section class="screen" id="screen-welcome" aria-labelledby="welcome-title">
+        <div class="welcome-hero">
+          <div class="fp-wrap fp-scan" data-fp="hero" aria-hidden="true"></div>
+          <p class="scan-label" aria-hidden="true"><span class="en">Scanning your unique soul…</span></p>
+          <h1 id="welcome-title" class="logo">
+            <span class="logo-main">SOUL POWER 365</span>
+            <span class="logo-sub">Unique You</span>
+            <span class="logo-edition">IT Teachers Edition</span>
+          </h1>
+        </div>
+
+        <div class="glass welcome-letter reveal">
+          <p class="ar lead">إلى من تترك بصمتها في العقول والقلوب...</p>
+          <p class="ar">لأنكِ أمضيتِ عامًا كاملًا في شحن العقول بالمعرفة والإلهام، حان الوقت لتشحني روحكِ بالسعادة.</p>
+          <p class="ar">هذه الميدالية ليست مجرد هدية، بل مصدر صغير للطاقة الإيجابية يرافقكِ أينما ذهبتِ.</p>
+          <p class="ar">على مدار 365 يومًا، ستنتظركِ كل يوم رسالة جديدة، تذكّركِ بقيمتكِ، وجمال روحكِ، وأثر عطائكِ.</p>
+          <div class="divider" aria-hidden="true"><span></span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3.3 5 6.9 5c2 0 3.4 1.1 5.1 3 1.7-1.9 3.1-3 5.1-3 3.6 0 5.7 3.6 4.4 6.8C19.5 16.4 12 21 12 21z"/></svg><span></span></div>
+          <p class="en" lang="en" dir="ltr">You spent the year powering minds. Now, it's time to recharge your soul.</p>
+          <p class="en" lang="en" dir="ltr">This is more than a keychain. It is your personal source of positive energy, with a new message waiting for you every day for 365 days.</p>
+        </div>
+
+        <ul class="features reveal" role="list">
+          <li class="glass feature">
+            <span class="feature-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
+            <div><h3><span class="ar">365 يومًا</span> <span class="en" lang="en" dir="ltr">365 Days</span></h3>
+            <p class="ar">رسالة ملهمة جديدة كل يوم.</p><p class="en" lang="en" dir="ltr">A new inspirational message every day.</p></div>
+          </li>
+          <li class="glass feature">
+            <span class="feature-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M13 7l-3.5 5.5h4L10.5 17"/></svg></span>
+            <div><h3><span class="ar">امسحي واشحني</span> <span class="en" lang="en" dir="ltr">Scan &amp; Recharge</span></h3>
+            <p class="ar">امسحي ميداليتكِ لتحصلي على جرعتكِ اليومية من الطاقة الإيجابية.</p><p class="en" lang="en" dir="ltr">Scan your keychain to receive your daily dose of positive energy.</p></div>
+          </li>
+          <li class="glass feature">
+            <span class="feature-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-6.5-4-8.2-8C2.7 9.3 4.5 6 7.6 6c1.8 0 3 1 4.4 2.6C13.4 7 14.6 6 16.4 6c3.1 0 4.9 3.3 3.8 6-1.7 4-8.2 8-8.2 8z"/><path d="M8.5 12.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8"/></svg></span>
+            <div><h3><span class="ar">طاقة إيجابية بلا حدود</span> <span class="en" lang="en" dir="ltr">Unlimited Positive Energy</span></h3>
+            <p class="ar">تذكير صغير بأنكِ مهمّة.</p><p class="en" lang="en" dir="ltr">A little reminder that you matter.</p></div>
+          </li>
+        </ul>
+
+        <div class="cta-row reveal">
+          <button class="btn btn-glow" id="btn-start" type="button">
+            <span class="ar" id="start-ar">ابدئي رحلتكِ</span><span class="sep" aria-hidden="true">|</span><span class="en" lang="en" id="start-en">Start Your Journey</span>
+          </button>
+          <p class="tagline"><span class="en" lang="en" dir="ltr">Not for your phone. <b>For your soul.</b></span></p>
+        </div>
+      </section>
+
+      <!-- ============ CHARGING ============ -->
+      <section class="screen" id="screen-charging" aria-label="Charging / جارٍ الشحن">
+        <div class="charge-stage">
+          <div class="fp-wrap fp-charge" data-fp="charge" aria-hidden="true"></div>
+          <div class="battery-wrap" id="charge-battery">
+            <div class="energy-orbit" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="battery big" role="progressbar" aria-label="Soul battery" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="battery-body"><div class="battery-fill"></div><div class="battery-segs"><i></i><i></i><i></i><i></i><i></i></div></div>
+              <div class="battery-cap"></div>
+            </div>
+            <div class="battery-pct"><span id="charge-pct">0</span>%</div>
+          </div>
+          <p class="charge-msg" id="charge-msg" aria-live="polite" lang="en" dir="ltr">Connecting to positive energy...</p>
+          <p class="charge-done" id="charge-done" lang="en" dir="ltr" hidden>FULLY CHARGED!</p>
+        </div>
+        <button class="skip-btn" id="btn-skip" type="button"><span class="ar">تخطّي</span> · <span class="en" lang="en">Skip</span></button>
+      </section>
+
+      <!-- ============ DAILY MESSAGE ============ -->
+      <section class="screen" id="screen-today" aria-labelledby="day-label">
+        <div class="celebration glass" id="celebration" hidden>
+          <div class="celebration-hearts" aria-hidden="true">💜 ✨ 💗 ✨ 💜</div>
+          <h2 lang="en" dir="ltr">365 Days Completed</h2>
+          <p class="ar">٣٦٥ يومًا من الطاقة الجميلة</p>
+          <p class="unlimited" lang="en" dir="ltr">Unlimited Positive Energy</p>
+        </div>
+
+        <div class="today-head">
+          <div class="fp-wrap fp-today" data-fp="today" aria-hidden="true"></div>
+          <div class="today-meta">
+            <div class="battery small full" aria-label="Fully charged / مشحونة بالكامل">
+              <div class="battery-body"><div class="battery-fill" style="width:100%"></div><div class="battery-segs"><i></i><i></i><i></i><i></i><i></i></div></div>
+              <div class="battery-cap"></div>
+              <span class="battery-label">100%</span>
+            </div>
+            <p class="day-label" id="day-label" lang="en" dir="ltr">DAY <b id="day-num">001</b> / 365</p>
+            <p class="cycle-badge" id="cycle-badge" hidden></p>
+            <p class="date-line"><span class="ar" id="date-ar"></span><span class="en" lang="en" dir="ltr" id="date-en"></span></p>
+          </div>
+        </div>
+
+        <article class="glass message-card" id="message-card" aria-live="polite">
+          <span class="msg-glow" aria-hidden="true"></span>
+          <p class="msg-ar" id="msg-ar"></p>
+          <div class="divider" aria-hidden="true"><span></span><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3.3 5 6.9 5c2 0 3.4 1.1 5.1 3 1.7-1.9 3.1-3 5.1-3 3.6 0 5.7 3.6 4.4 6.8C19.5 16.4 12 21 12 21z"/></svg><span></span></div>
+          <p class="msg-en" id="msg-en" lang="en" dir="ltr"></p>
+          <div class="floating-hearts" aria-hidden="true"><i>♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
+        </article>
+
+        <div class="actions">
+          <a class="btn btn-action" id="btn-share" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.6a8.2 8.2 0 0 1-12.2 7.1L4 20l1.3-3.7A8.2 8.2 0 1 1 20 11.6z"/><path d="M9 9.2c.3 2.4 2.6 4.8 5.6 5.6l1.2-1.3-1.7-.9-.8.8c-1-.4-2-1.4-2.5-2.5l.8-.8-.8-1.7z"/></svg>
+            <span><span class="ar">شاركي الطاقة الإيجابية</span><span class="en" lang="en">Share Positive Energy</span></span>
+          </a>
+          <button class="btn btn-action" id="btn-save" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="3"/><circle cx="9.5" cy="9" r="1.8"/><path d="M4.5 17l4.5-4.5 3.5 3.5 2.5-2.5 4.5 4.5"/></svg>
+            <span><span class="ar">احفظي رسالتي</span><span class="en" lang="en">Save My Message</span></span>
+          </button>
+          <button class="btn btn-action fav-toggle" id="btn-fav" type="button" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-6.5-4-8.2-8C2.7 9.3 4.5 6 7.6 6c1.8 0 3 1 4.4 2.6C13.4 7 14.6 6 16.4 6c3.1 0 4.9 3.3 3.8 6-1.7 4-8.2 8-8.2 8z"/></svg>
+            <span><span class="ar" id="fav-ar">أضيفي للمفضلة</span><span class="en" lang="en" id="fav-en">Add to Favorites</span></span>
+          </button>
+        </div>
+
+        <div class="glass progress-card">
+          <div class="progress-top">
+            <span class="ar">رحلتكِ هذا العام</span>
+            <span class="en" lang="en" dir="ltr"><b id="progress-pct">0%</b> of your journey</span>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Journey progress" aria-valuemin="1" aria-valuemax="365" aria-valuenow="1" id="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <div class="progress-ends" lang="en" dir="ltr"><span>Day 1</span><span>Day 365</span></div>
+        </div>
+
+        <div class="glass tomorrow">
+          <p class="ar">غدًا تنتظركِ رسالة جديدة.</p>
+          <p class="en" lang="en" dir="ltr">Tomorrow, a new message awaits you.</p>
+          <div class="countdown" lang="en" dir="ltr" aria-live="off">
+            <div><b id="cd-h">00</b><small>hrs</small></div><span>:</span>
+            <div><b id="cd-m">00</b><small>min</small></div><span>:</span>
+            <div><b id="cd-s">00</b><small>sec</small></div>
+          </div>
+          <button class="link-btn" id="btn-recharge" type="button"><span class="ar">اشحني مرة أخرى</span> · <span class="en" lang="en">Recharge again</span> ⚡</button>
+        </div>
+      </section>
+
+      <!-- ============ JOURNEY ============ -->
+      <section class="screen" id="screen-journey" aria-labelledby="journey-title">
+        <h2 class="section-title" id="journey-title"><span class="ar">رحلتي مع الطاقة الإيجابية</span><span class="en" lang="en" dir="ltr">My Energy Journey</span></h2>
+        <p class="section-sub" id="journey-sub"></p>
+        <div class="card-list" id="journey-list"></div>
+      </section>
+
+      <!-- ============ FAVORITES ============ -->
+      <section class="screen" id="screen-favorites" aria-labelledby="fav-title">
+        <h2 class="section-title" id="fav-title"><span class="ar">رسائلي المفضلة</span><span class="en" lang="en" dir="ltr">My Favorites</span></h2>
+        <div class="card-list" id="fav-list"></div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <p lang="en" dir="ltr"><b>SOUL POWER 365</b> – Unique You</p>
+      <p lang="en" dir="ltr">Made with love. Powered by technology. <span aria-hidden="true">💜</span></p>
+    </footer>
+
+    <!-- Bottom navigation -->
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Main" hidden>
+      <a href="#today" data-nav="today">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="5" width="10" height="16" rx="2.5"/><path d="M10 3h4M12 9.5l-1.5 3h3L12 16"/></svg>
+        <span class="ar">اليوم</span><span class="en" lang="en">Today</span>
+      </a>
+      <a href="#journey" data-nav="journey">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18c3-1 4-5 7-5s3 3 5 3 3-5 4-9"/><circle cx="4" cy="18" r="1.6"/><circle cx="20" cy="7" r="1.6"/></svg>
+        <span class="ar">رحلتي</span><span class="en" lang="en">Journey</span>
+      </a>
+      <a href="#favorites" data-nav="favorites">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-6.5-4-8.2-8C2.7 9.3 4.5 6 7.6 6c1.8 0 3 1 4.4 2.6C13.4 7 14.6 6 16.4 6c3.1 0 4.9 3.3 3.8 6-1.7 4-8.2 8-8.2 8z"/></svg>
+        <span class="ar">المفضلة</span><span class="en" lang="en">Favorites</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Image preview modal -->
+  <div class="modal" id="image-modal" role="dialog" aria-modal="true" aria-labelledby="image-modal-title" hidden>
+    <div class="modal-card glass">
+      <button class="icon-btn modal-close" type="button" data-close aria-label="Close / إغلاق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <h2 id="image-modal-title"><span class="ar">صورتكِ جاهزة</span> <span class="en" lang="en">Your image is ready</span></h2>
+      <div class="image-preview"><img id="image-preview" alt="Your SOUL POWER 365 message image"></div>
+      <div class="modal-actions">
+        <button class="btn btn-glow" id="btn-image-share" type="button" hidden><span class="ar">مشاركة / حفظ</span><span class="sep">|</span><span class="en" lang="en">Share / Save</span></button>
+        <a class="btn btn-action" id="btn-image-download" download="soul-power-365.png" href="#"><span class="ar">تنزيل</span><span class="sep">|</span><span class="en" lang="en">Download</span></a>
+      </div>
+      <p class="hint"><span class="ar">على الآيفون: اضغطي مطولًا على الصورة ثم «حفظ في الصور».</span><br><span class="en" lang="en" dir="ltr">On iPhone, you can also long-press the image and choose “Save to Photos”.</span></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <noscript><p class="noscript">SOUL POWER 365 needs JavaScript to charge your soul. ✨ يرجى تفعيل JavaScript.</p></noscript>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
