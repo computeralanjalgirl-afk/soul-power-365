@@ -1,0 +1,2561 @@
+{
+  "version": 1,
+  "notes": "Edit 'arabic' / 'english' / 'category' freely. Keep exactly 365 entries with days 1-365. Day 365 is shown inside the celebration screen.",
+  "messages": [
+    {
+      "id": "sp365-001",
+      "day": 1,
+      "arabic": "تذكّري دائمًا أن بصمتكِ في حياة الآخرين أجمل بكثير مما تتخيلين.",
+      "english": "Never underestimate the beautiful impact you leave on others.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-002",
+      "day": 2,
+      "arabic": "أعيدي تشغيل أفكاركِ، وليس أحلامكِ.",
+      "english": "Restart your thoughts, not your dreams.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-003",
+      "day": 3,
+      "arabic": "السعادة لا تحتاج إلى مناسبة، يكفي أن تلاحظيها.",
+      "english": "Happiness doesn't need an occasion; you only need to notice it.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-004",
+      "day": 4,
+      "arabic": "أحبّي نفسكِ بالطريقة التي تتمنين أن يحبكِ بها الآخرون.",
+      "english": "Love yourself the way you wish others would love you.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-005",
+      "day": 5,
+      "arabic": "كل صباح جديد فرصة لبداية أجمل.",
+      "english": "Every new morning is a chance for a more beautiful beginning.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-006",
+      "day": 6,
+      "arabic": "ثقي بخطواتكِ، فقد وصلتِ إلى هنا بجدارة.",
+      "english": "Trust your steps; you earned your way here.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-007",
+      "day": 7,
+      "arabic": "توقّفي لحظة، واشكري نفسكِ على كل ما تحمّلتِه.",
+      "english": "Pause for a moment and thank yourself for all you've carried.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-008",
+      "day": 8,
+      "arabic": "تنفّسي بعمق، فاللحظة الحالية آمنة.",
+      "english": "Breathe deeply; this present moment is safe.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-009",
+      "day": 9,
+      "arabic": "الراحة ليست خطأ في النظام، بل جزء من نجاحه.",
+      "english": "Rest is not a system error. It is part of success.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-010",
+      "day": 10,
+      "arabic": "تعثّرتِ من قبل ونهضتِ، وستفعلين ذلك مجددًا.",
+      "english": "You've stumbled before and risen, and you'll do it again.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-011",
+      "day": 11,
+      "arabic": "لستِ مضطرة لأن تكوني كما كنتِ بالأمس.",
+      "english": "You don't have to be who you were yesterday.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-012",
+      "day": 12,
+      "arabic": "العمل جزء من حياتكِ، لا كل حياتكِ.",
+      "english": "Work is part of your life, not all of it.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-013",
+      "day": 13,
+      "arabic": "ابدئي يومكِ بنية طيبة، وسيتبعكِ الخير.",
+      "english": "Start your day with a kind intention, and good things will follow.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-014",
+      "day": 14,
+      "arabic": "أنتِ تستحقين نفس الطاقة الجميلة التي تمنحينها للآخرين.",
+      "english": "You deserve the same beautiful energy you give to others.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-015",
+      "day": 15,
+      "arabic": "أنهيتِ مهمة كنتِ تؤجلينها؟ هذا يستحق الاحتفال.",
+      "english": "Finished a task you'd been putting off? That deserves a celebration.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-016",
+      "day": 16,
+      "arabic": "أنرتِ عقولًا كثيرة هذا العام، والآن حان دور روحكِ لتستنير.",
+      "english": "You lit up many minds this year; now it's your soul's turn to shine.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-017",
+      "day": 17,
+      "arabic": "احفظي اللحظات الجميلة، واحذفي ما يثقل قلبكِ.",
+      "english": "Save the beautiful moments. Delete what weighs you down.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-018",
+      "day": 18,
+      "arabic": "ابحثي اليوم عن ثلاثة أشياء صغيرة تجعلكِ تبتسمين.",
+      "english": "Look for three small things that make you smile today.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-019",
+      "day": 19,
+      "arabic": "كوني لطيفة مع نفسكِ، فأنتِ تبذلين أكثر مما يراه أحد.",
+      "english": "Be gentle with yourself; you give more than anyone sees.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-020",
+      "day": 20,
+      "arabic": "ما زال في حكايتكِ فصول جميلة لم تُكتَب بعد.",
+      "english": "There are still beautiful chapters in your story yet to be written.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-021",
+      "day": 21,
+      "arabic": "ارفعي رأسكِ، فأنتِ تعرفين أكثر مما تظنين.",
+      "english": "Hold your head high; you know more than you think.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-022",
+      "day": 22,
+      "arabic": "الامتنان يحوّل ما لدينا إلى ما يكفي.",
+      "english": "Gratitude turns what we have into enough.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-023",
+      "day": 23,
+      "arabic": "ليس عليكِ أن تحملي العالم كله على كتفيكِ.",
+      "english": "You don't have to carry the whole world on your shoulders.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-024",
+      "day": 24,
+      "arabic": "النوم الجيد ليس رفاهية، بل صيانة ضرورية للروح.",
+      "english": "Good sleep isn't a luxury; it's essential maintenance for the soul.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-025",
+      "day": 25,
+      "arabic": "الأيام الصعبة تصنع نساءً أقوى.",
+      "english": "Hard days make stronger women.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-026",
+      "day": 26,
+      "arabic": "كل يوم فرصة لتتعلّمي شيئًا جديدًا عن نفسكِ.",
+      "english": "Every day is a chance to learn something new about yourself.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-027",
+      "day": 27,
+      "arabic": "أغلقي الحاسوب، وافتحي قلبكِ لمن تحبين.",
+      "english": "Close the laptop and open your heart to the people you love.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-028",
+      "day": 28,
+      "arabic": "طاقتكِ الإيجابية تصل إلى من حولكِ قبل كلماتكِ.",
+      "english": "Your positive energy reaches people before your words do.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-029",
+      "day": 29,
+      "arabic": "قيمتكِ لا تنقص لأن أحدًا لم يرها.",
+      "english": "Your worth doesn't decrease because someone failed to see it.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-030",
+      "day": 30,
+      "arabic": "احتفلي بالخطوات الصغيرة، فهي التي تصنع الرحلة.",
+      "english": "Celebrate small steps; they are what make the journey.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-031",
+      "day": 31,
+      "arabic": "كلمة تشجيع قلتِها يومًا ما زالت تُلهم أحدهم حتى الآن.",
+      "english": "A word of encouragement you once said is still inspiring someone today.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-032",
+      "day": 32,
+      "arabic": "روحكِ تحتاج إلى تحديث، لا إلى استبدال.",
+      "english": "Your soul needs an update, not a replacement.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-033",
+      "day": 33,
+      "arabic": "فنجان قهوة دافئ ولحظة هدوء قد يكونان كل ما تحتاجينه.",
+      "english": "A warm cup of coffee and a quiet moment may be all you need.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-034",
+      "day": 34,
+      "arabic": "تحدّثي إلى نفسكِ كما تتحدثين إلى صديقة تحبينها.",
+      "english": "Speak to yourself the way you would speak to a friend you love.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-035",
+      "day": 35,
+      "arabic": "حتى أطول الليالي تنتهي بشروق.",
+      "english": "Even the longest nights end with a sunrise.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-036",
+      "day": 36,
+      "arabic": "صوتكِ الواثق يفتح أبوابًا كثيرة.",
+      "english": "Your confident voice opens many doors.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-037",
+      "day": 37,
+      "arabic": "اكتبي ثلاث نِعَم صغيرة لاحظتِها اليوم.",
+      "english": "Write down three small blessings you noticed today.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-038",
+      "day": 38,
+      "arabic": "دعي ما لا تستطيعين تغييره يمضي بسلام.",
+      "english": "Let what you cannot change go in peace.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-039",
+      "day": 39,
+      "arabic": "حتى الأرض ترتاح في الشتاء لتزهر في الربيع.",
+      "english": "Even the earth rests in winter so it can bloom in spring.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-040",
+      "day": 40,
+      "arabic": "لا بأس أن تتعبي، لكن لا تستسلمي.",
+      "english": "It's okay to be tired, but don't give up.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-041",
+      "day": 41,
+      "arabic": "النمو أحيانًا هادئ ولا يُرى، لكنه حقيقي.",
+      "english": "Growth is sometimes quiet and unseen, but it's real.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-042",
+      "day": 42,
+      "arabic": "لا بأس أن تتركي بعض المهام للغد.",
+      "english": "It's okay to leave some tasks for tomorrow.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-043",
+      "day": 43,
+      "arabic": "اجعلي ابتسامتكِ أول ما يراه العالم منكِ اليوم.",
+      "english": "Let your smile be the first thing the world sees from you today.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-044",
+      "day": 44,
+      "arabic": "وجودكِ وحده إضافة جميلة لهذا العالم.",
+      "english": "Your presence alone is a beautiful addition to this world.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-045",
+      "day": 45,
+      "arabic": "استيقظتِ اليوم وحاولتِ، وهذا إنجاز.",
+      "english": "You woke up today and tried. That's an achievement.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-046",
+      "day": 46,
+      "arabic": "أغلقي التبويبات المفتوحة في عقلكِ، وركّزي على واحدة.",
+      "english": "Close the open tabs in your mind and focus on one.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-047",
+      "day": 47,
+      "arabic": "الأثر الذي تتركينه لا يُرى في يوم، بل يظهر عبر السنين.",
+      "english": "The impact you leave isn't seen in a day; it shows over the years.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-048",
+      "day": 48,
+      "arabic": "ضحكتكِ مُعدية، فلا تبخلي بها على العالم.",
+      "english": "Your laughter is contagious. Don't keep it from the world.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-049",
+      "day": 49,
+      "arabic": "لا بأس بوضع الطيران أحيانًا.",
+      "english": "Airplane mode is okay sometimes.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-050",
+      "day": 50,
+      "arabic": "لستِ مضطرة لأن تكوني مثالية حتى تستحقي الحب.",
+      "english": "You don't have to be perfect to deserve love.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-051",
+      "day": 51,
+      "arabic": "الأشياء الجميلة تأخذ وقتها، فلا تستعجليها.",
+      "english": "Beautiful things take their time. Don't rush them.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-052",
+      "day": 52,
+      "arabic": "لا تُصغّري نفسكِ لتريحي الآخرين.",
+      "english": "Don't shrink yourself to make others comfortable.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-053",
+      "day": 53,
+      "arabic": "هناك من يحمد الله على وجودكِ في حياته.",
+      "english": "Someone out there is grateful you are in their life.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-054",
+      "day": 54,
+      "arabic": "السلام الداخلي يبدأ حين تتوقفين عن مقاومة اللحظة.",
+      "english": "Inner peace begins when you stop fighting the moment.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-055",
+      "day": 55,
+      "arabic": "خذي استراحة قبل أن يطلبها جسدكِ بإلحاح.",
+      "english": "Take a break before your body has to demand one.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-056",
+      "day": 56,
+      "arabic": "كل عثرة علّمتكِ شيئًا جعلكِ أكثر حكمة.",
+      "english": "Every stumble taught you something that made you wiser.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-057",
+      "day": 57,
+      "arabic": "اقرئي اليوم صفحة واحدة من كتاب تحبينه.",
+      "english": "Read one page today from a book you love.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-058",
+      "day": 58,
+      "arabic": "ضعي حدودًا واضحة، فهي تحمي طاقتكِ.",
+      "english": "Set clear boundaries; they protect your energy.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-059",
+      "day": 59,
+      "arabic": "أحيطي نفسكِ بمن يضيفون إلى روحكِ نورًا.",
+      "english": "Surround yourself with people who add light to your soul.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-060",
+      "day": 60,
+      "arabic": "لا تقيسي قيمتكِ بعدد المهام التي أنجزتِها اليوم.",
+      "english": "Don't measure your worth by how many tasks you finished today.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-061",
+      "day": 61,
+      "arabic": "دوّني إنجازًا صغيرًا واحدًا قبل أن تنامي.",
+      "english": "Note one small win before you go to sleep.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-062",
+      "day": 62,
+      "arabic": "حين يتعطل شيء، تذكّري: لكل خطأ برمجي حل.",
+      "english": "When something breaks, remember: every bug has a fix.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-063",
+      "day": 63,
+      "arabic": "صبركِ على كل سؤال وكل محاولة هدية لا تُنسى.",
+      "english": "Your patience with every question and every attempt is an unforgettable gift.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-064",
+      "day": 64,
+      "arabic": "اسمحي لنفسكِ بالفرح دون أن تشعري بالذنب.",
+      "english": "Allow yourself joy without feeling guilty.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-065",
+      "day": 65,
+      "arabic": "خصّصي اليوم وقتًا صغيرًا لشيء تحبينه، فقط لأجلكِ.",
+      "english": "Set aside a little time today for something you love, just for you.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-066",
+      "day": 66,
+      "arabic": "ازرعي اليوم بذرة أمل، وستزهر في وقتها.",
+      "english": "Plant a seed of hope today; it will bloom in its time.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-067",
+      "day": 67,
+      "arabic": "جرّبي حتى لو كنتِ خائفة، فالشجاعة تبدأ هكذا.",
+      "english": "Try, even if you're afraid. That's how courage begins.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-068",
+      "day": 68,
+      "arabic": "اشكري جسدكِ الذي حملكِ طوال هذا العام.",
+      "english": "Thank your body for carrying you through this year.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-069",
+      "day": 69,
+      "arabic": "اجلسي في هدوء خمس دقائق، واستمعي إلى نفسكِ.",
+      "english": "Sit quietly for five minutes and listen to yourself.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-070",
+      "day": 70,
+      "arabic": "لا بأس أن تقضي يومًا بلا إنجازات، فالراحة إنجاز أيضًا.",
+      "english": "It's okay to have a day without achievements; rest is an achievement too.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-071",
+      "day": 71,
+      "arabic": "أنتِ كالشجرة؛ تنحني مع الريح، لكنها لا تنكسر.",
+      "english": "You are like a tree: you bend with the wind, but you don't break.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-072",
+      "day": 72,
+      "arabic": "الأخطاء ليست فشلًا، بل بيانات للتعلّم.",
+      "english": "Mistakes aren't failures; they're data for learning.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-073",
+      "day": 73,
+      "arabic": "وقت العائلة ليس وقتًا ضائعًا من الإنتاجية.",
+      "english": "Family time isn't time lost from productivity.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-074",
+      "day": 74,
+      "arabic": "كلمة طيبة منكِ قد تغيّر يوم أحدهم بالكامل.",
+      "english": "A kind word from you could change someone's whole day.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-075",
+      "day": 75,
+      "arabic": "أنتِ نسخة أصلية لا تتكرر، ولا تحتاج إلى مقارنة.",
+      "english": "You are an original, one of a kind, beyond comparison.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-076",
+      "day": 76,
+      "arabic": "كل مهمة منجزة سطر في قصة نجاحكِ.",
+      "english": "Every completed task is a line in your success story.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-077",
+      "day": 77,
+      "arabic": "اشحني روحكِ قبل أن تصل إلى ٥٪.",
+      "english": "Charge your soul before it hits 5%.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-078",
+      "day": 78,
+      "arabic": "تمايلي على أغنيتكِ المفضلة، حتى لو كنتِ وحدكِ.",
+      "english": "Sway to your favorite song, even if you're alone.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-079",
+      "day": 79,
+      "arabic": "هناك من سيتذكّر لطفكِ أكثر مما سيتذكّر الدرس.",
+      "english": "Someone will remember your kindness more than the lesson.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-080",
+      "day": 80,
+      "arabic": "نظرتكِ إلى نفسكِ هي أول هدية تقدّمينها لقلبكِ كل صباح.",
+      "english": "The way you see yourself is the first gift you give your heart each morning.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-081",
+      "day": 81,
+      "arabic": "ما تمرّين به الآن ليس النهاية، بل منعطف في الطريق.",
+      "english": "What you're going through now isn't the end; it's a turn in the road.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-082",
+      "day": 82,
+      "arabic": "أنتِ قادرة على أشياء لم تكتشفيها بعد.",
+      "english": "You are capable of things you haven't discovered yet.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-083",
+      "day": 83,
+      "arabic": "الامتنان نافذة نرى منها الجمال في العادي.",
+      "english": "Gratitude is a window to the beauty in ordinary things.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-084",
+      "day": 84,
+      "arabic": "ليس كل شيء يستحق ردّة فعل.",
+      "english": "Not everything deserves a reaction.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-085",
+      "day": 85,
+      "arabic": "اشربي الماء، وتمدّدي قليلًا، وتنفّسي.",
+      "english": "Drink some water, stretch a little, and breathe.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-086",
+      "day": 86,
+      "arabic": "القوة الحقيقية أن تستمري بلطف رغم الألم.",
+      "english": "True strength is continuing gently despite the pain.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-087",
+      "day": 87,
+      "arabic": "كوني فضولية، فالفضول بداية كل اكتشاف.",
+      "english": "Stay curious; curiosity is the beginning of every discovery.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-088",
+      "day": 88,
+      "arabic": "ليست كل رسالة بريد إلكتروني بحاجة إلى ردّ فوري.",
+      "english": "Not every email needs an immediate reply.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-089",
+      "day": 89,
+      "arabic": "اختاري أفكاركِ كما تختارين أجمل ملابسكِ.",
+      "english": "Choose your thoughts the way you choose your favorite clothes.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-090",
+      "day": 90,
+      "arabic": "أنتِ لستِ خطأً في الشيفرة، بل أجمل ميزة فيها.",
+      "english": "You're not a bug in the code; you're its best feature.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-091",
+      "day": 91,
+      "arabic": "رأيكِ مهم، وصوتكِ يستحق أن يُسمَع.",
+      "english": "Your opinion matters, and your voice deserves to be heard.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-092",
+      "day": 92,
+      "arabic": "لا تنتظري الإنجاز الكبير لتشعري بالفخر.",
+      "english": "Don't wait for a big achievement to feel proud.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-093",
+      "day": 93,
+      "arabic": "السعادة تسكن في التفاصيل التي نمرّ بها مسرعين.",
+      "english": "Happiness lives in the details we rush past.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-094",
+      "day": 94,
+      "arabic": "امسحي الذاكرة المؤقتة من القلق.",
+      "english": "Clear your cache of worry.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-095",
+      "day": 95,
+      "arabic": "عيوبكِ الصغيرة جزء من حكايتكِ الجميلة، لا أخطاء فيها.",
+      "english": "Your small imperfections are part of your beautiful story, not mistakes in it.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-096",
+      "day": 96,
+      "arabic": "احتفظي بالأمل في جيبكِ كما تحتفظين بهذه الميدالية.",
+      "english": "Keep hope in your pocket, just like this keychain.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-097",
+      "day": 97,
+      "arabic": "قراراتكِ نابعة من خبرة وحكمة، فثقي بها.",
+      "english": "Your decisions come from experience and wisdom. Trust them.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-098",
+      "day": 98,
+      "arabic": "قولي شكرًا لشخص ساعدكِ دون أن يُطلَب منه.",
+      "english": "Say thank you to someone who helped you without being asked.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-099",
+      "day": 99,
+      "arabic": "هدوؤكِ قوة، لا ضعف.",
+      "english": "Your calm is strength, not weakness.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-100",
+      "day": 100,
+      "arabic": "أطفئي الإشعارات قليلًا، واشحني نفسكِ أولًا.",
+      "english": "Turn off notifications for a while and charge yourself first.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-101",
+      "day": 101,
+      "arabic": "ما مررتِ به لم يكسركِ، بل صقلكِ.",
+      "english": "What you went through didn't break you; it refined you.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-102",
+      "day": 102,
+      "arabic": "تعلّمي مهارة صغيرة جديدة هذا الشهر، لأجلكِ فقط.",
+      "english": "Learn one small new skill this month, just for you.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-103",
+      "day": 103,
+      "arabic": "وازني بين ما تعطينه وما تأخذينه.",
+      "english": "Balance what you give with what you receive.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-104",
+      "day": 104,
+      "arabic": "الطاقة التي تبثّينها تعود إليكِ مضاعفة.",
+      "english": "The energy you send out comes back to you multiplied.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-105",
+      "day": 105,
+      "arabic": "أنتِ لا تعلّمين البرمجة فقط، بل تعلّمين الثقة بالنفس.",
+      "english": "You don't just teach code; you teach self-confidence.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-106",
+      "day": 106,
+      "arabic": "لستِ مضطرة لإثبات قيمتكِ لأحد كل يوم.",
+      "english": "You don't need to prove your worth to anyone every day.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-107",
+      "day": 107,
+      "arabic": "أحسنتِ اليوم، حتى لو لم يقلها أحد.",
+      "english": "You did well today, even if no one said it.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-108",
+      "day": 108,
+      "arabic": "اتصالكِ بنفسكِ أهم من أي شبكة Wi-Fi.",
+      "english": "Your connection with yourself matters more than any Wi-Fi network.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-109",
+      "day": 109,
+      "arabic": "استمتعي بالرحلة، فليس كل الجمال في الوصول.",
+      "english": "Enjoy the journey; not all the beauty is in arriving.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-110",
+      "day": 110,
+      "arabic": "اعتني بنفسكِ كما تعتنين بكل من تحبين.",
+      "english": "Take care of yourself the way you care for everyone you love.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-111",
+      "day": 111,
+      "arabic": "ثقي أن الخير قادم، ولو تأخر قليلًا.",
+      "english": "Trust that good things are coming, even if they're a little late.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-112",
+      "day": 112,
+      "arabic": "الثقة ليست غياب الخوف، بل المضيّ رغمه.",
+      "english": "Confidence isn't the absence of fear; it's moving forward anyway.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-113",
+      "day": 113,
+      "arabic": "احمدي الله على لحظة هدوء، ولو كانت قصيرة.",
+      "english": "Be thankful for a moment of calm, however short.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-114",
+      "day": 114,
+      "arabic": "اتركي القلق عند الباب، وادخلي يومكِ بخفّة.",
+      "english": "Leave your worry at the door and step lightly into your day.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-115",
+      "day": 115,
+      "arabic": "الاسترخاء ليس كسلًا، بل استعادة للطاقة.",
+      "english": "Relaxing isn't laziness; it's restoring your energy.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-116",
+      "day": 116,
+      "arabic": "خطوة صغيرة إلى الأمام ما زالت تقدّمًا.",
+      "english": "A small step forward is still progress.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-117",
+      "day": 117,
+      "arabic": "نسختكِ القادمة ستشكركِ على ما تبدئينه اليوم.",
+      "english": "The next version of you will thank you for what you start today.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-118",
+      "day": 118,
+      "arabic": "اجعلي في يومكِ وقتًا لا يملكه أحد غيركِ.",
+      "english": "Keep a part of your day that belongs to no one but you.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-119",
+      "day": 119,
+      "arabic": "ركّزي على ما يمكنكِ فعله، لا على ما لا يمكن.",
+      "english": "Focus on what you can do, not on what you can't.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-120",
+      "day": 120,
+      "arabic": "شكرًا لكل مرة آمنتِ فيها بطالبة قبل أن تؤمن بنفسها.",
+      "english": "Thank you for every time you believed in a student before she believed in herself.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-121",
+      "day": 121,
+      "arabic": "ما تقدّمينه بصمت له أثر أكبر مما تظنين.",
+      "english": "What you give quietly has a bigger impact than you think.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-122",
+      "day": 122,
+      "arabic": "شربتِ ماءً كافيًا؟ ابتسمتِ؟ تنفّستِ بعمق؟ كلها انتصارات.",
+      "english": "Drank enough water? Smiled? Took a deep breath? All victories.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-123",
+      "day": 123,
+      "arabic": "حمّلي اليوم ملفًا جديدًا من الأمل.",
+      "english": "Download a fresh file of hope today.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-124",
+      "day": 124,
+      "arabic": "اصنعي اليوم ذكرى صغيرة جميلة.",
+      "english": "Create one small beautiful memory today.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-125",
+      "day": 125,
+      "arabic": "ابتسمي لانعكاسكِ في المرآة اليوم، فهو يستحق.",
+      "english": "Smile at your reflection today. She deserves it.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-126",
+      "day": 126,
+      "arabic": "الغيوم تمرّ، والسماء تبقى.",
+      "english": "Clouds pass; the sky remains.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-127",
+      "day": 127,
+      "arabic": "أنتِ أقوى من أي شكّ يزوركِ اليوم.",
+      "english": "You are stronger than any doubt that visits you today.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-128",
+      "day": 128,
+      "arabic": "في كل يوم شيء يستحق الشكر، حتى في الأيام الصعبة.",
+      "english": "Every day holds something to be thankful for, even the hard ones.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-129",
+      "day": 129,
+      "arabic": "لستِ مسؤولة عن مشاعر الجميع.",
+      "english": "You are not responsible for everyone's feelings.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-130",
+      "day": 130,
+      "arabic": "استمتعي بعطلة نهاية الأسبوع دون التفكير في بداية الأسبوع القادم.",
+      "english": "Enjoy your weekend without thinking about the week ahead.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-131",
+      "day": 131,
+      "arabic": "الصعوبات مؤقتة، أما قوتكِ فباقية.",
+      "english": "Hardships are temporary; your strength is lasting.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-132",
+      "day": 132,
+      "arabic": "لا تقارني فصلكِ الأول بالفصل العشرين لغيركِ.",
+      "english": "Don't compare your chapter one to someone else's chapter twenty.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-133",
+      "day": 133,
+      "arabic": "الإنتاجية الحقيقية تبدأ من عقل مرتاح.",
+      "english": "True productivity starts with a rested mind.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-134",
+      "day": 134,
+      "arabic": "كوني سبب ابتسامة أحدهم اليوم.",
+      "english": "Be the reason someone smiles today.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-135",
+      "day": 135,
+      "arabic": "كما يحتاج الحاسوب إلى إعادة تشغيل، تحتاجين أنتِ إلى استراحة.",
+      "english": "Just as a computer needs a restart, you need a break.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-136",
+      "day": 136,
+      "arabic": "أنتِ كافية تمامًا، كما أنتِ الآن.",
+      "english": "You are enough, exactly as you are right now.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-137",
+      "day": 137,
+      "arabic": "التقدّم البطيء يظل تقدّمًا، فاحتفي به.",
+      "english": "Slow progress is still progress; celebrate it.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-138",
+      "day": 138,
+      "arabic": "وراء كل فكرة مبدعة معلمة فتحت لها الباب.",
+      "english": "Behind every creative idea is a teacher who opened the door.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-139",
+      "day": 139,
+      "arabic": "امنحي قلبكِ إجازة قصيرة من القلق.",
+      "english": "Give your heart a short vacation from worry.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-140",
+      "day": 140,
+      "arabic": "زر التراجع لا يعمل في الحياة، لكن زر الحفظ يعمل على الذكريات الجميلة.",
+      "english": "Ctrl+Z doesn't work in life, but Ctrl+S works on beautiful memories.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-141",
+      "day": 141,
+      "arabic": "حين تقسين على نفسكِ، تذكّري كم مرة كنتِ رحيمة بغيركِ.",
+      "english": "When you are hard on yourself, remember how often you have been kind to others.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-142",
+      "day": 142,
+      "arabic": "لا تفقدي الأمل في نفسكِ، فأنتِ تتغيرين للأفضل كل يوم.",
+      "english": "Don't lose hope in yourself; you grow a little better every day.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-143",
+      "day": 143,
+      "arabic": "امشي بثقة، فخطواتكِ تترك أثرًا.",
+      "english": "Walk with confidence; your steps leave a mark.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-144",
+      "day": 144,
+      "arabic": "الامتنان لا يغيّر الماضي، لكنه يغيّر طريقة رؤيتنا له.",
+      "english": "Gratitude doesn't change the past, but it changes how we see it.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-145",
+      "day": 145,
+      "arabic": "السكينة أن تكوني راضية عن قلبكِ، لا عن آراء الناس.",
+      "english": "Serenity is being at peace with your heart, not with people's opinions.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-146",
+      "day": 146,
+      "arabic": "امنحي عينيكِ استراحة من الشاشات، وانظري إلى شيء أخضر.",
+      "english": "Give your eyes a break from screens and look at something green.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-147",
+      "day": 147,
+      "arabic": "لا يُقاس صمودكِ بعدم السقوط، بل بالنهوض في كل مرة.",
+      "english": "Resilience isn't never falling; it's getting back up every time.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-148",
+      "day": 148,
+      "arabic": "التغيير يبدأ بقرار صغير يتكرر كل يوم.",
+      "english": "Change begins with a small decision, repeated every day.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-149",
+      "day": 149,
+      "arabic": "اتركي العمل في العمل، واحملي معكِ إلى البيت الهدوء فقط.",
+      "english": "Leave work at work, and carry only calm home with you.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-150",
+      "day": 150,
+      "arabic": "افتحي النافذة، ودعي الضوء والهواء يجدّدان طاقتكِ.",
+      "english": "Open the window and let light and fresh air renew your energy.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-151",
+      "day": 151,
+      "arabic": "كلمة «لا» حين تحتاجينها هي احترام لقيمتكِ.",
+      "english": "Saying \"no\" when you need to is respect for your own worth.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-152",
+      "day": 152,
+      "arabic": "كافئي نفسكِ على أسبوع أنهيتِه بنجاح.",
+      "english": "Reward yourself for a week you got through successfully.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-153",
+      "day": 153,
+      "arabic": "الفرح قرار صغير نتخذه مرات كثيرة في اليوم.",
+      "english": "Joy is a small decision we make many times a day.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-154",
+      "day": 154,
+      "arabic": "أنتِ الشيفرة المصدرية لأجمل نسخة منكِ.",
+      "english": "You are the source code of the best version of yourself.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-155",
+      "day": 155,
+      "arabic": "ما تزرعينه في القلوب يثمر في أماكن لا تتوقعينها.",
+      "english": "What you plant in hearts bears fruit in places you'd never expect.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-156",
+      "day": 156,
+      "arabic": "أنتِ بيتكِ الأول، فاجعليه مكانًا دافئًا.",
+      "english": "You are your first home. Make it a warm place.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-157",
+      "day": 157,
+      "arabic": "أحيانًا يكون الانتظار جزءًا من الاستعداد لشيء أجمل.",
+      "english": "Sometimes waiting is part of preparing for something better.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-158",
+      "day": 158,
+      "arabic": "لا تنتظري أن تكوني مستعدة تمامًا؛ ابدئي وستتعلمين.",
+      "english": "Don't wait to feel completely ready. Start, and you'll learn.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-159",
+      "day": 159,
+      "arabic": "انظري إلى ما أنجزتِه بعين الامتنان، لا بعين النقص.",
+      "english": "Look at what you've done with gratitude, not with a sense of lack.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-160",
+      "day": 160,
+      "arabic": "اختاري معاركِ بحكمة، واحفظي سلامكِ.",
+      "english": "Choose your battles wisely, and protect your peace.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-161",
+      "day": 161,
+      "arabic": "نامي مبكرًا الليلة، فالغد يستحق نسخة مرتاحة منكِ.",
+      "english": "Sleep early tonight; tomorrow deserves a well-rested you.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-162",
+      "day": 162,
+      "arabic": "ابكي إن احتجتِ، ثم امسحي دموعكِ وأكملي.",
+      "english": "Cry if you need to, then wipe your tears and keep going.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-163",
+      "day": 163,
+      "arabic": "اخرجي من منطقة الراحة خطوة واحدة فقط.",
+      "english": "Take just one step outside your comfort zone.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-164",
+      "day": 164,
+      "arabic": "لا تجعلي قائمة المهام تسرق لحظاتكِ الجميلة.",
+      "english": "Don't let the to-do list steal your beautiful moments.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-165",
+      "day": 165,
+      "arabic": "الامتنان والابتسامة شاحنان سريعان للروح.",
+      "english": "Gratitude and a smile are fast chargers for the soul.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-166",
+      "day": 166,
+      "arabic": "انتبهي للبرامج التي تعمل في الخلفية وتستنزف طاقتكِ.",
+      "english": "Watch out for background programs that drain your energy.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-167",
+      "day": 167,
+      "arabic": "لا تسمحي ليوم صعب أن يقنعكِ بأنكِ أقل.",
+      "english": "Don't let a hard day convince you that you are less.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-168",
+      "day": 168,
+      "arabic": "انظري إلى قائمة ما أنجزتِه، لا إلى ما تبقّى فقط.",
+      "english": "Look at your done list, not only at what's left.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-169",
+      "day": 169,
+      "arabic": "لا تؤجلي فرحتكِ حتى ينتهي كل شيء، فالقائمة لا تنتهي أبدًا.",
+      "english": "Don't postpone your joy until everything is done; the list never ends.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-170",
+      "day": 170,
+      "arabic": "العطاء الذي قدّمتِه هذا العام يستحق وقفة شكر طويلة.",
+      "english": "The giving you offered this year deserves a long pause of thanks.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-171",
+      "day": 171,
+      "arabic": "لا بأس أن تختاري نفسكِ أحيانًا.",
+      "english": "It's okay to choose yourself sometimes.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-172",
+      "day": 172,
+      "arabic": "الأبواب المغلقة تقودكِ أحيانًا إلى أبواب أوسع.",
+      "english": "Closed doors sometimes lead you to wider ones.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-173",
+      "day": 173,
+      "arabic": "أفكاركِ تستحق أن تُطرَح على الطاولة.",
+      "english": "Your ideas deserve a seat at the table.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-174",
+      "day": 174,
+      "arabic": "اشكري الأشخاص الذين يجعلون أيامكِ أخفّ.",
+      "english": "Thank the people who make your days lighter.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-175",
+      "day": 175,
+      "arabic": "تأمّلي السماء قليلًا، فهي تذكّرنا بأن كل شيء يمضي.",
+      "english": "Watch the sky for a while; it reminds us that everything passes.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-176",
+      "day": 176,
+      "arabic": "الإجازة ليست مكافأة تُكتسَب، بل حاجة تُلبّى.",
+      "english": "A break isn't a reward to earn; it's a need to meet.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-177",
+      "day": 177,
+      "arabic": "تجاوزتِ كل أيامكِ الصعبة حتى الآن، بنسبة مئة بالمئة.",
+      "english": "You've made it through one hundred percent of your hard days so far.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-178",
+      "day": 178,
+      "arabic": "ما تتعلّمينه لا يضيع أبدًا.",
+      "english": "What you learn is never wasted.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-179",
+      "day": 179,
+      "arabic": "«لا» لبعض الأشياء تعني «نعم» لنفسكِ.",
+      "english": "\"No\" to some things means \"yes\" to yourself.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-180",
+      "day": 180,
+      "arabic": "أنتِ مصدر إلهام، حتى في أبسط تصرفاتكِ.",
+      "english": "You are an inspiration, even in your simplest actions.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-181",
+      "day": 181,
+      "arabic": "حدّثي جدولكِ اليومي بميزة جديدة اسمها: وقت لي.",
+      "english": "Update your daily schedule with a new feature called: me time.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-182",
+      "day": 182,
+      "arabic": "مكانكِ محفوظ في قلوب كثيرة، حتى لو لم يُقَل ذلك بصوت عالٍ.",
+      "english": "You have a place in many hearts, even if no one says it out loud.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-183",
+      "day": 183,
+      "arabic": "اقرئي شيئًا يجعلكِ تبتسمين قبل النوم.",
+      "english": "Read something that makes you smile before you sleep.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-184",
+      "day": 184,
+      "arabic": "خطوتكِ الصغيرة اليوم هي قفزة الغد.",
+      "english": "Your small step today is tomorrow's leap.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-185",
+      "day": 185,
+      "arabic": "رسائل الخطأ تساعدكِ على الإصلاح، وليست أحكامًا عليكِ.",
+      "english": "Error messages help you fix things; they are not judgments of you.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-186",
+      "day": 186,
+      "arabic": "قلبكِ الطيب يستحق أن يُعامَل بلطف، حتى منكِ.",
+      "english": "Your kind heart deserves kindness, even from you.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-187",
+      "day": 187,
+      "arabic": "دعي قلبكِ يتوقع الخير، فالتفاؤل طاقة.",
+      "english": "Let your heart expect good things; optimism is energy.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-188",
+      "day": 188,
+      "arabic": "تذكّري التحديات التي تجاوزتِها، فهي دليل قوتكِ.",
+      "english": "Remember the challenges you've overcome; they are proof of your strength.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-189",
+      "day": 189,
+      "arabic": "صباح يحمل أنفاسًا جديدة نعمة تستحق الشكر.",
+      "english": "A morning with fresh breath is a blessing worth gratitude.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-190",
+      "day": 190,
+      "arabic": "ما كُتب لكِ سيصلكِ في وقته.",
+      "english": "What is meant for you will reach you in its time.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-191",
+      "day": 191,
+      "arabic": "اجلسي في الشمس قليلًا، ودعي الدفء يعيد شحنكِ.",
+      "english": "Sit in the sun for a little while and let the warmth recharge you.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-192",
+      "day": 192,
+      "arabic": "أنتِ أقوى مما تبدين، وأشجع مما تشعرين.",
+      "english": "You are stronger than you seem and braver than you feel.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-193",
+      "day": 193,
+      "arabic": "اسألي نفسكِ اليوم: ما الذي أريد أن أتعلّمه بعد ذلك؟",
+      "english": "Ask yourself today: what do I want to learn next?",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-194",
+      "day": 194,
+      "arabic": "اختاري ما هو مهم، ودعي الباقي ينتظر.",
+      "english": "Choose what matters, and let the rest wait.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-195",
+      "day": 195,
+      "arabic": "ابتعدي عمّا يستنزف طاقتكِ بلا سبب.",
+      "english": "Step away from whatever drains your energy for no reason.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-196",
+      "day": 196,
+      "arabic": "كنتِ الضوء في يوم أحدهم دون أن تعلمي.",
+      "english": "You were the light in someone's day without knowing it.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-197",
+      "day": 197,
+      "arabic": "السعادة ليست غياب المشكلات، بل حضور اللحظات الجميلة رغمها.",
+      "english": "Happiness isn't the absence of problems, but beautiful moments despite them.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-198",
+      "day": 198,
+      "arabic": "أحلامكِ ليست أكبر منكِ، بل أنتِ على قدرها.",
+      "english": "Your dreams aren't too big for you. You are equal to them.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-199",
+      "day": 199,
+      "arabic": "الإنجاز ليس دائمًا كبيرًا، أحيانًا يكون مجرد الاستمرار.",
+      "english": "Achievement isn't always big; sometimes it's simply continuing.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-200",
+      "day": 200,
+      "arabic": "كل إصدار جديد منكِ أجمل من سابقه.",
+      "english": "Every new version of you is more beautiful than the last.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-201",
+      "day": 201,
+      "arabic": "سامحي نفسكِ على ما لم تكوني تعرفينه بالأمس.",
+      "english": "Forgive yourself for what you didn't know yesterday.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-202",
+      "day": 202,
+      "arabic": "الغد صفحة بيضاء، وأنتِ من تختار ألوانها.",
+      "english": "Tomorrow is a blank page, and you choose its colors.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-203",
+      "day": 203,
+      "arabic": "ثقتكِ بنفسكِ أجمل ما ترتدينه.",
+      "english": "Confidence is the most beautiful thing you wear.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-204",
+      "day": 204,
+      "arabic": "القلب الممتنّ قلب مطمئن.",
+      "english": "A grateful heart is a peaceful heart.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-205",
+      "day": 205,
+      "arabic": "خفّفي سرعتكِ، فالحياة ليست سباقًا.",
+      "english": "Slow down; life is not a race.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-206",
+      "day": 206,
+      "arabic": "افعلي اليوم شيئًا واحدًا ببطء، واستمتعي بكل لحظة فيه.",
+      "english": "Do one thing slowly today and enjoy every moment of it.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-207",
+      "day": 207,
+      "arabic": "حين يضيق الطريق، تذكّري أن الضيق لا يدوم.",
+      "english": "When the path narrows, remember that hard times don't last.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-208",
+      "day": 208,
+      "arabic": "كل خبرة جديدة تضيف لونًا إلى لوحتكِ.",
+      "english": "Every new experience adds a color to your canvas.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-209",
+      "day": 209,
+      "arabic": "حياتكِ أوسع من جدول الحصص.",
+      "english": "Your life is bigger than a class timetable.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-210",
+      "day": 210,
+      "arabic": "حين تشعّين، يشعّ المكان من حولكِ.",
+      "english": "When you shine, the space around you shines too.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-211",
+      "day": 211,
+      "arabic": "المعلمة الرائعة إنسانة أولًا، فاعتني بالإنسانة.",
+      "english": "A great teacher is a human first. Take care of the human.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-212",
+      "day": 212,
+      "arabic": "سجّلي الخروج من الأفكار السلبية.",
+      "english": "Log out of negative thoughts.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-213",
+      "day": 213,
+      "arabic": "اتصلي بشخص يجعلكِ تضحكين.",
+      "english": "Call someone who makes you laugh.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-214",
+      "day": 214,
+      "arabic": "لا يُقاس النور بعدد من رآه، بل بقدرته على الإضاءة.",
+      "english": "Light isn't measured by how many see it, but by how much it illuminates.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-215",
+      "day": 215,
+      "arabic": "ابتسمي لكل مشكلة حللتِها هذا الأسبوع.",
+      "english": "Smile at every problem you solved this week.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-216",
+      "day": 216,
+      "arabic": "جمالكِ لا يُقاس بإنجازاتكِ، بل بروحكِ.",
+      "english": "Your beauty isn't measured by your achievements, but by your spirit.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-217",
+      "day": 217,
+      "arabic": "النور الصغير يكفي لتبديد عتمة كبيرة.",
+      "english": "A small light is enough to chase away great darkness.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-218",
+      "day": 218,
+      "arabic": "لا بأس أن تقولي: أنا فخورة بنفسي.",
+      "english": "It's okay to say: I am proud of myself.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-219",
+      "day": 219,
+      "arabic": "تذكّري أن ما كنتِ تتمنينه يومًا، أصبح لديكِ الآن.",
+      "english": "Remember that some of what you once wished for, you now have.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-220",
+      "day": 220,
+      "arabic": "السلام قرار تتخذينه في كل مرة تختارين فيها الهدوء.",
+      "english": "Peace is a choice you make each time you choose calm.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-221",
+      "day": 221,
+      "arabic": "الكوب الفارغ لا يسقي أحدًا، فاملئي كوبكِ أولًا.",
+      "english": "An empty cup can't pour for anyone. Fill yours first.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-222",
+      "day": 222,
+      "arabic": "الماس يتشكّل تحت الضغط، وكذلك أنتِ.",
+      "english": "Diamonds form under pressure, and so do you.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-223",
+      "day": 223,
+      "arabic": "البذور تنمو في الظلام قبل أن ترى الضوء.",
+      "english": "Seeds grow in the dark before they see the light.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-224",
+      "day": 224,
+      "arabic": "خصّصي مساءً هذا الأسبوع لهواية تحبينها.",
+      "english": "Set aside one evening this week for a hobby you love.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-225",
+      "day": 225,
+      "arabic": "استمعي إلى أغنية ترفع معنوياتكِ في طريقكِ اليوم.",
+      "english": "Listen to an uplifting song on your way today.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-226",
+      "day": 226,
+      "arabic": "كلمة المرور لسعادتكِ لا يعرفها أحد غيركِ.",
+      "english": "Only you know the password to your happiness.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-227",
+      "day": 227,
+      "arabic": "زهرة، أو رائحة مطر، أو كلمة طيبة... لا تستهيني بها.",
+      "english": "A flower, the smell of rain, a kind word... never underestimate them.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-228",
+      "day": 228,
+      "arabic": "شغفكِ بالتقنية أشعل شغفًا في عقول أخرى.",
+      "english": "Your passion for technology sparked passion in other minds.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-229",
+      "day": 229,
+      "arabic": "لكِ الحق في أن تأخذي مساحتكِ دون اعتذار.",
+      "english": "You have the right to take up space without apologizing.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-230",
+      "day": 230,
+      "arabic": "أنهيتِ عامًا كاملًا، وهذا وحده إنجاز عظيم.",
+      "english": "You finished a whole year, and that alone is a great achievement.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-231",
+      "day": 231,
+      "arabic": "اجعلي النسخ الاحتياطي لذكرياتكِ الجميلة عادة يومية.",
+      "english": "Make backing up your beautiful memories a daily habit.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-232",
+      "day": 232,
+      "arabic": "امنحي نفسكِ الصبر الذي تمنحينه لكل من حولكِ.",
+      "english": "Give yourself the patience you give everyone around you.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-233",
+      "day": 233,
+      "arabic": "ما زال لديكِ الوقت لتحققي ما تحلمين به.",
+      "english": "You still have time to achieve what you dream of.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-234",
+      "day": 234,
+      "arabic": "ما تعتبرينه عاديًا، يراه غيركِ موهبة.",
+      "english": "What you consider ordinary, others see as a gift.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-235",
+      "day": 235,
+      "arabic": "اشكري نفسكِ على صبركِ، فقد كان جميلًا.",
+      "english": "Thank yourself for your patience; it was beautiful.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-236",
+      "day": 236,
+      "arabic": "أغمضي عينيكِ، ودعي كتفيكِ يسترخيان.",
+      "english": "Close your eyes and let your shoulders relax.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-237",
+      "day": 237,
+      "arabic": "استلقي، واستمعي إلى موسيقى هادئة، ولا تفعلي شيئًا.",
+      "english": "Lie down, listen to calm music, and do nothing at all.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-238",
+      "day": 238,
+      "arabic": "لا بأس أن تطلبي المساعدة، فهذه شجاعة أيضًا.",
+      "english": "It's okay to ask for help; that's courage too.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-239",
+      "day": 239,
+      "arabic": "تطوّركِ لا يحتاج إلى جمهور، يكفي أن تشعري به.",
+      "english": "Your growth doesn't need an audience; it's enough that you feel it.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-240",
+      "day": 240,
+      "arabic": "التوازن ليس أن تفعلي كل شيء، بل أن تفعلي ما يناسبكِ.",
+      "english": "Balance isn't doing everything; it's doing what's right for you.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-241",
+      "day": 241,
+      "arabic": "اللطف لغة تفهمها كل القلوب.",
+      "english": "Kindness is a language every heart understands.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-242",
+      "day": 242,
+      "arabic": "اجعلي يومكِ أخفّ بابتسامة صادقة.",
+      "english": "Make your day lighter with one genuine smile.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-243",
+      "day": 243,
+      "arabic": "أنتِ لستِ آلة، ولا يُطلب منكِ العمل بنسبة ١٠٠٪ طوال الوقت.",
+      "english": "You're not a machine, and you aren't meant to run at 100% all the time.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-244",
+      "day": 244,
+      "arabic": "ما تملكينه من رحمة وذكاء مزيج نادر.",
+      "english": "Your blend of compassion and intelligence is rare.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-245",
+      "day": 245,
+      "arabic": "احتفلي اليوم بشيء تعلّمتِه، مهما كان صغيرًا.",
+      "english": "Celebrate something you learned today, however small.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-246",
+      "day": 246,
+      "arabic": "كل «فهمتُ الآن!» سمعتِها كانت بفضل صبركِ.",
+      "english": "Every \"I get it now!\" you heard was thanks to your patience.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-247",
+      "day": 247,
+      "arabic": "احتفي بكونكِ أنتِ، بكل تفاصيلكِ.",
+      "english": "Celebrate being you, in every detail.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-248",
+      "day": 248,
+      "arabic": "الأمل ليس انتظارًا سلبيًا، بل خطوة صغيرة نحو ما نريد.",
+      "english": "Hope isn't passive waiting; it's a small step toward what we want.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-249",
+      "day": 249,
+      "arabic": "افعلي اليوم شيئًا يخيفكِ قليلًا، وراقبي كيف تكبرين.",
+      "english": "Do something that scares you a little today, and watch yourself grow.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-250",
+      "day": 250,
+      "arabic": "الامتنان يجعل الطاقة الإيجابية تتدفق بلا انقطاع.",
+      "english": "Gratitude keeps positive energy flowing endlessly.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-251",
+      "day": 251,
+      "arabic": "ليس عليكِ أن تفهمي كل شيء اليوم.",
+      "english": "You don't have to understand everything today.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-252",
+      "day": 252,
+      "arabic": "التعب إشارة، وليس ضعفًا.",
+      "english": "Tiredness is a signal, not a weakness.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-253",
+      "day": 253,
+      "arabic": "كل يوم تواصلين فيه هو انتصار صغير.",
+      "english": "Every day you keep going is a small victory.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-254",
+      "day": 254,
+      "arabic": "الحكمة تأتي من التجربة، والتجربة تأتي من المحاولة.",
+      "english": "Wisdom comes from experience, and experience comes from trying.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-255",
+      "day": 255,
+      "arabic": "اسمحي لنفسكِ بأن تكوني غير متاحة أحيانًا.",
+      "english": "Allow yourself to be unavailable sometimes.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-256",
+      "day": 256,
+      "arabic": "لا تدعي غيمة واحدة تحجب عنكِ جمال السماء كلها.",
+      "english": "Don't let one cloud hide the beauty of the whole sky.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-257",
+      "day": 257,
+      "arabic": "ما يُسعدكِ يستحق مكانًا في جدولكِ.",
+      "english": "What makes you happy deserves a place in your schedule.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-258",
+      "day": 258,
+      "arabic": "قلبكِ هو أقوى معالج في هذا النظام.",
+      "english": "Your heart is the most powerful processor in this system.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-259",
+      "day": 259,
+      "arabic": "حين تشكّين في نفسكِ، تذكّري كل مرة قلتِ فيها «لا أستطيع» ثم استطعتِ.",
+      "english": "When you doubt yourself, remember every time you said \"I can't\" and then did.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-260",
+      "day": 260,
+      "arabic": "الشجاعة الصغيرة كل يوم تصنع قوة كبيرة مع الوقت.",
+      "english": "Small daily courage builds great strength over time.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-261",
+      "day": 261,
+      "arabic": "خارج الفصل، أنتِ إنسانة تستحق كل الحب والتقدير.",
+      "english": "Outside the classroom, you are a person who deserves all the love and appreciation.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-262",
+      "day": 262,
+      "arabic": "صوتكِ الداخلي يستحق أن يكون أرحم الأصوات.",
+      "english": "Your inner voice deserves to be the kindest one.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-263",
+      "day": 263,
+      "arabic": "كل نهاية بداية متنكّرة.",
+      "english": "Every ending is a beginning in disguise.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-264",
+      "day": 264,
+      "arabic": "لستِ بحاجة إلى موافقة الجميع لتكوني على حق.",
+      "english": "You don't need everyone's approval to be right.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-265",
+      "day": 265,
+      "arabic": "شكرًا لأنكِ تختارين اللطف كل يوم.",
+      "english": "Thank you for choosing kindness every day.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-266",
+      "day": 266,
+      "arabic": "الصمت أحيانًا أجمل إجابة.",
+      "english": "Silence is sometimes the most beautiful answer.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-267",
+      "day": 267,
+      "arabic": "قيلولة قصيرة قد تعيد إليكِ يومًا كاملًا.",
+      "english": "A short nap can give you back a whole day.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-268",
+      "day": 268,
+      "arabic": "الجرح الذي شُفي أصبح قصة قوة.",
+      "english": "A healed wound becomes a story of strength.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-269",
+      "day": 269,
+      "arabic": "اختاري التقدّم بدل الكمال.",
+      "english": "Choose progress over perfection.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-270",
+      "day": 270,
+      "arabic": "جودة وقتكِ أهم من كميته.",
+      "english": "The quality of your time matters more than the quantity.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-271",
+      "day": 271,
+      "arabic": "ابدئي صباحكِ بكلمة جميلة لنفسكِ.",
+      "english": "Begin your morning with a kind word to yourself.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-272",
+      "day": 272,
+      "arabic": "ابحثي عن الإشارة القوية: أشخاص يقوّون اتصالكِ بالحياة.",
+      "english": "Look for a strong signal: people who strengthen your connection to life.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-273",
+      "day": 273,
+      "arabic": "لحظاتكِ السعيدة ليست ترفًا، بل غذاء للروح.",
+      "english": "Your happy moments aren't a luxury; they nourish your soul.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-274",
+      "day": 274,
+      "arabic": "تستحقين التقدير، حتى في الأيام التي تشعرين فيها بأنكِ لم تقدّمي الكثير.",
+      "english": "You deserve appreciation, even on days you feel you gave little.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-275",
+      "day": 275,
+      "arabic": "يوم هادئ بلا خسائر هو انتصار أيضًا.",
+      "english": "A calm day without losses is a victory too.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-276",
+      "day": 276,
+      "arabic": "التحميل قد يكون بطيئًا، لكنه سيكتمل.",
+      "english": "The loading may be slow, but it will complete.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-277",
+      "day": 277,
+      "arabic": "حبّكِ لنفسكِ ليس أنانية، بل وقود لكل عطاء.",
+      "english": "Loving yourself isn't selfish; it fuels everything you give.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-278",
+      "day": 278,
+      "arabic": "تمسّكي بأحلامكِ، فهي تعرف طريقها إليكِ.",
+      "english": "Hold on to your dreams; they know their way to you.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-279",
+      "day": 279,
+      "arabic": "أنتِ صاحبة القلم في حكايتكِ.",
+      "english": "You are the author of your own story.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-280",
+      "day": 280,
+      "arabic": "انظري حولكِ: هناك دائمًا ما يستحق الابتسامة.",
+      "english": "Look around you: there's always something worth a smile.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-281",
+      "day": 281,
+      "arabic": "احمي مساحتكِ الهادئة كما تحمين شيئًا ثمينًا.",
+      "english": "Protect your quiet space as you would something precious.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-282",
+      "day": 282,
+      "arabic": "اجعلي الصيف موسمًا للراحة، لا لتعويض كل ما فات.",
+      "english": "Make summer a season for rest, not for catching up on everything.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-283",
+      "day": 283,
+      "arabic": "ابدئي من حيث أنتِ، بما لديكِ.",
+      "english": "Start where you are, with what you have.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-284",
+      "day": 284,
+      "arabic": "كل سؤال تطرحينه يفتح نافذة جديدة.",
+      "english": "Every question you ask opens a new window.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-285",
+      "day": 285,
+      "arabic": "أنجزي الأهم، واحتفلي، ثم ارتاحي.",
+      "english": "Do what matters most, celebrate, then rest.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-286",
+      "day": 286,
+      "arabic": "ما تركّزين عليه يكبر، فركّزي على الجميل.",
+      "english": "What you focus on grows, so focus on the beautiful.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-287",
+      "day": 287,
+      "arabic": "أثركِ لا ينتهي بانتهاء العام الدراسي.",
+      "english": "Your impact doesn't end when the school year does.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-288",
+      "day": 288,
+      "arabic": "جرّبي شيئًا جديدًا اليوم، ولو كان طريقًا مختلفًا إلى البيت.",
+      "english": "Try something new today, even just a different way home.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-289",
+      "day": 289,
+      "arabic": "افصلي القابس قليلًا، وأعيدي الاتصال بنفسكِ.",
+      "english": "Unplug for a while and reconnect with yourself.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-290",
+      "day": 290,
+      "arabic": "أنتِ لستِ دوركِ فقط، بل إنسانة كاملة بأحلامها ومشاعرها.",
+      "english": "You are not just your role; you are a whole person with dreams and feelings.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-291",
+      "day": 291,
+      "arabic": "اكتبي «أحسنتُ» بجانب كل مهمة تنهينها.",
+      "english": "Write \"well done\" next to every task you finish.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-292",
+      "day": 292,
+      "arabic": "اكتبي لنفسكِ اليوم جملة لطيفة، واحتفظي بها.",
+      "english": "Write yourself one kind sentence today, and keep it.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-293",
+      "day": 293,
+      "arabic": "الربيع يعود دائمًا، مهما طال الشتاء.",
+      "english": "Spring always returns, however long the winter.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-294",
+      "day": 294,
+      "arabic": "ثقي بحدسكِ، فقد صقلته التجارب.",
+      "english": "Trust your intuition; experience has sharpened it.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-295",
+      "day": 295,
+      "arabic": "احتفظي بقائمة امتنان، واقرئيها حين يثقل يومكِ.",
+      "english": "Keep a gratitude list, and read it when your day feels heavy.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-296",
+      "day": 296,
+      "arabic": "قلبكِ يعرف الطريق، فامنحيه فرصة للكلام.",
+      "english": "Your heart knows the way; give it a chance to speak.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-297",
+      "day": 297,
+      "arabic": "ارتاحي دون أن تبرّري ذلك لأحد.",
+      "english": "Rest without justifying it to anyone.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-298",
+      "day": 298,
+      "arabic": "العاصفة لا تستمر إلى الأبد، والهدوء قادم.",
+      "english": "The storm doesn't last forever; calm is coming.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-299",
+      "day": 299,
+      "arabic": "لم يفُت الأوان أبدًا لتبدئي حلمًا جديدًا.",
+      "english": "It's never too late to start a new dream.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-300",
+      "day": 300,
+      "arabic": "لا تؤجلي حياتكِ إلى ما بعد انتهاء المهام.",
+      "english": "Don't postpone your life until the tasks are done.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-301",
+      "day": 301,
+      "arabic": "وجودكِ في أي مكان يجعله أكثر دفئًا.",
+      "english": "Your presence makes any place warmer.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-302",
+      "day": 302,
+      "arabic": "البهجة الحقيقية تبدأ من الداخل، ثم تفيض على من حولكِ.",
+      "english": "True joy starts within, then overflows onto those around you.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-303",
+      "day": 303,
+      "arabic": "صنعتِ فرقًا، وهذا وحده يكفي ليكون العام ناجحًا.",
+      "english": "You made a difference, and that alone makes the year a success.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-304",
+      "day": 304,
+      "arabic": "حتى أذكى الأنظمة تحتاج وقتًا للمعالجة، وكذلك مشاعركِ.",
+      "english": "Even the smartest systems need processing time, and so do your feelings.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-305",
+      "day": 305,
+      "arabic": "قيمتكِ ثابتة، لا تتغير مع تغيّر المزاج أو الظروف.",
+      "english": "Your worth is constant; it doesn't change with moods or circumstances.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-306",
+      "day": 306,
+      "arabic": "الطريق الطويل يُقطَع بخطوات صغيرة متتالية.",
+      "english": "A long road is traveled one small step at a time.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-307",
+      "day": 307,
+      "arabic": "لستِ مشروعًا يحتاج إلى إصلاح، بل إنسانة تستحق الاحتواء.",
+      "english": "You are not a project to fix; you are a person worth embracing.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-308",
+      "day": 308,
+      "arabic": "في داخلكِ نور لا تطفئه الظروف.",
+      "english": "There is a light within you that circumstances cannot put out.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-309",
+      "day": 309,
+      "arabic": "اطلبي الفرصة التي تستحقينها.",
+      "english": "Ask for the opportunity you deserve.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-310",
+      "day": 310,
+      "arabic": "حين نشكر الصغير من النِّعم، نرى الكبير منها بوضوح.",
+      "english": "When we're grateful for small blessings, we see the big ones clearly.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-311",
+      "day": 311,
+      "arabic": "لا تسمحي لضجيج العالم أن يعلو على صوتكِ الداخلي.",
+      "english": "Don't let the world's noise drown out your inner voice.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-312",
+      "day": 312,
+      "arabic": "نزهة قصيرة في الهواء الطلق دواء بسيط ومجاني.",
+      "english": "A short walk outside is simple, free medicine.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-313",
+      "day": 313,
+      "arabic": "تعلّمتِ أن تحوّلي الحجارة في طريقكِ إلى درجات.",
+      "english": "You've learned to turn the stones in your path into stairs.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-314",
+      "day": 314,
+      "arabic": "انظري إلى نفسكِ قبل عام، وابتسمي لكل ما تغيّر.",
+      "english": "Look at who you were a year ago, and smile at all that has changed.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-315",
+      "day": 315,
+      "arabic": "الهاتف يمكنه الانتظار، أما لحظاتكِ فلا.",
+      "english": "Your phone can wait; your moments can't.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-316",
+      "day": 316,
+      "arabic": "أرسلي اليوم رسالة لطيفة لشخص تفتقدينه.",
+      "english": "Send a kind message today to someone you miss.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-317",
+      "day": 317,
+      "arabic": "فعّلي وضع السعادة، واجعليه الإعداد الافتراضي.",
+      "english": "Turn on happiness mode, and make it your default setting.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-318",
+      "day": 318,
+      "arabic": "تذكّري ضحكة جعلتكِ تدمعين يومًا، واسمحي لها أن تعود.",
+      "english": "Remember a laugh that once brought you to tears, and let it return.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-319",
+      "day": 319,
+      "arabic": "شكرًا لأنكِ جعلتِ التقنية أكثر إنسانية.",
+      "english": "Thank you for making technology more human.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-320",
+      "day": 320,
+      "arabic": "أنتِ متصلة بمصدر طاقة لا ينقطع: قلبكِ.",
+      "english": "You're connected to a power source that never cuts out: your heart.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-321",
+      "day": 321,
+      "arabic": "اطلبي ما تحتاجينه بثقة، فاحتياجاتكِ مهمة.",
+      "english": "Ask for what you need with confidence. Your needs matter.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-322",
+      "day": 322,
+      "arabic": "افخري بنفسكِ لأنكِ لم تتوقفي.",
+      "english": "Be proud of yourself for not stopping.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-323",
+      "day": 323,
+      "arabic": "كوني صديقتكِ المفضلة في الأيام الصعبة.",
+      "english": "Be your own best friend on the hard days.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-324",
+      "day": 324,
+      "arabic": "اليوم أفضل يوم لتبدئي من جديد.",
+      "english": "Today is the best day to start again.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-325",
+      "day": 325,
+      "arabic": "أخطاؤكِ لا تلغي كفاءتكِ.",
+      "english": "Your mistakes don't cancel your competence.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-326",
+      "day": 326,
+      "arabic": "شكرًا لقلبكِ الذي لم يتوقف عن العطاء.",
+      "english": "Thank you to your heart, which never stopped giving.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-327",
+      "day": 327,
+      "arabic": "الرضا كنز لا يُشترى.",
+      "english": "Contentment is a treasure money can't buy.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-328",
+      "day": 328,
+      "arabic": "اسمحي لعقلكِ أن يتجوّل بلا هدف لبعض الوقت.",
+      "english": "Let your mind wander without purpose for a while.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-329",
+      "day": 329,
+      "arabic": "ثقي بقدرتكِ على التعافي، فقد فعلتِها من قبل.",
+      "english": "Trust your ability to heal; you've done it before.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-330",
+      "day": 330,
+      "arabic": "التعلّم رحلة لا تنتهي، وهذا أجمل ما فيها.",
+      "english": "Learning is an endless journey, and that's the best part.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-331",
+      "day": 331,
+      "arabic": "كوني حاضرة بالكامل حيثما كنتِ.",
+      "english": "Be fully present wherever you are.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-332",
+      "day": 332,
+      "arabic": "الطاقة الجميلة لا تنفد، بل تتجدد كلما شاركتِها.",
+      "english": "Beautiful energy never runs out; it renews every time you share it.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-333",
+      "day": 333,
+      "arabic": "شاركي فرحتكِ، فالفرح يتضاعف حين نتقاسمه.",
+      "english": "Share your joy; it multiplies when it's shared.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-334",
+      "day": 334,
+      "arabic": "لا تحتاجين إلى صلاحيات مسؤول النظام لتكوني سعيدة.",
+      "english": "You don't need admin permissions to be happy.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-335",
+      "day": 335,
+      "arabic": "علّمتِ الكثيرات أن الخطأ خطوة نحو الحل، فتذكّري ذلك لنفسكِ أيضًا.",
+      "english": "You taught many that a mistake is a step toward the solution. Remember that for yourself, too.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-336",
+      "day": 336,
+      "arabic": "هناك من يتعلّم منكِ دون أن تعرفي.",
+      "english": "Someone is learning from you without you even knowing.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-337",
+      "day": 337,
+      "arabic": "تقدّمتِ اليوم ولو بنسبة واحد بالمئة، وهذا يكفي.",
+      "english": "You moved forward by one percent today, and that's enough.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-338",
+      "day": 338,
+      "arabic": "ما تشعرين به مهم، فامنحيه مساحة دون أن تحكمي عليه.",
+      "english": "What you feel matters. Give it space without judging it.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-339",
+      "day": 339,
+      "arabic": "الأشياء الجميلة تبحث عنكِ أيضًا.",
+      "english": "Beautiful things are looking for you, too.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-340",
+      "day": 340,
+      "arabic": "قفي في مساحتكِ بهدوء وثبات.",
+      "english": "Stand in your space with calm and steadiness.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-341",
+      "day": 341,
+      "arabic": "لكل تجربة درس، ولكل درس سبب للامتنان.",
+      "english": "Every experience holds a lesson, and every lesson a reason for gratitude.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-342",
+      "day": 342,
+      "arabic": "كل شيء سيكون بخير، خطوة بخطوة.",
+      "english": "Everything will be okay, one step at a time.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-343",
+      "day": 343,
+      "arabic": "الهدوء بعد يوم طويل حقّكِ، لا امتياز.",
+      "english": "Quiet after a long day is your right, not a privilege.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-344",
+      "day": 344,
+      "arabic": "حتى أبطأ تقدّم يظل أفضل من التوقف.",
+      "english": "Even the slowest progress beats standing still.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-345",
+      "day": 345,
+      "arabic": "أعيدي اكتشاف شغف قديم تركتِه جانبًا.",
+      "english": "Rediscover an old passion you set aside.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-346",
+      "day": 346,
+      "arabic": "الإجازة فرصة لتتذكّري من تكونين خارج العمل.",
+      "english": "A vacation is a chance to remember who you are outside of work.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-347",
+      "day": 347,
+      "arabic": "ارتدي اليوم لونًا يُبهجكِ.",
+      "english": "Wear a color that brightens your mood today.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-348",
+      "day": 348,
+      "arabic": "لا تنتظري الظروف المثالية لتكوني سعيدة.",
+      "english": "Don't wait for perfect conditions to be happy.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-349",
+      "day": 349,
+      "arabic": "البصمة الرقمية قد تُنسى، أما بصمتكِ في القلوب فتبقى.",
+      "english": "Digital footprints fade; your mark on hearts remains.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-350",
+      "day": 350,
+      "arabic": "في كل مشروع صغير صنعته طالباتكِ شيء من روحكِ.",
+      "english": "In every small project your students built, there's a piece of your spirit.",
+      "category": "teacher-appreciation"
+    },
+    {
+      "id": "sp365-351",
+      "day": 351,
+      "arabic": "لا تنتظري إذنًا من أحد لتؤمني بنفسكِ.",
+      "english": "Don't wait for anyone's permission to believe in yourself.",
+      "category": "self-worth"
+    },
+    {
+      "id": "sp365-352",
+      "day": 352,
+      "arabic": "تعلّمتِ أداة جديدة هذا العام؟ صفّقي لنفسكِ.",
+      "english": "Learned a new tool this year? Give yourself a round of applause.",
+      "category": "small-achievements"
+    },
+    {
+      "id": "sp365-353",
+      "day": 353,
+      "arabic": "اختاري اليوم أن تري في نفسكِ ما يراه من يحبونكِ.",
+      "english": "Today, choose to see in yourself what those who love you see.",
+      "category": "self-love"
+    },
+    {
+      "id": "sp365-354",
+      "day": 354,
+      "arabic": "ابقي قريبة من الأشخاص الذين يوقظون فيكِ الأمل.",
+      "english": "Stay close to the people who awaken hope in you.",
+      "category": "hope"
+    },
+    {
+      "id": "sp365-355",
+      "day": 355,
+      "arabic": "أنتِ أكثر استعدادًا مما يقوله لكِ الخوف.",
+      "english": "You are more ready than your fear tells you.",
+      "category": "confidence"
+    },
+    {
+      "id": "sp365-356",
+      "day": 356,
+      "arabic": "أنتِ نعمة في حياة من حولكِ، فلا تنسي ذلك.",
+      "english": "You are a blessing in the lives of those around you. Don't forget it.",
+      "category": "gratitude"
+    },
+    {
+      "id": "sp365-357",
+      "day": 357,
+      "arabic": "اغفري، لا لأنهم يستحقون، بل لأنكِ تستحقين السلام.",
+      "english": "Forgive, not because they deserve it, but because you deserve peace.",
+      "category": "inner-peace"
+    },
+    {
+      "id": "sp365-358",
+      "day": 358,
+      "arabic": "أبطئي الإيقاع، فالروح تحتاج وقتًا لتلحق بكِ.",
+      "english": "Slow the rhythm; your soul needs time to catch up with you.",
+      "category": "rest"
+    },
+    {
+      "id": "sp365-359",
+      "day": 359,
+      "arabic": "ليّنة القلب، صلبة الإرادة؛ هكذا أنتِ.",
+      "english": "Soft of heart, strong of will. That is you.",
+      "category": "resilience"
+    },
+    {
+      "id": "sp365-360",
+      "day": 360,
+      "arabic": "أنتِ تتغيرين وتنضجين، وهذا يستحق الاحتفال.",
+      "english": "You are changing and maturing, and that deserves celebration.",
+      "category": "growth"
+    },
+    {
+      "id": "sp365-361",
+      "day": 361,
+      "arabic": "خفّفي حملكِ، فليس كل شيء عاجلًا.",
+      "english": "Lighten your load; not everything is urgent.",
+      "category": "work-life-balance"
+    },
+    {
+      "id": "sp365-362",
+      "day": 362,
+      "arabic": "استقبلي يومكِ كما تستقبلين صديقة عزيزة.",
+      "english": "Greet your day the way you'd greet a dear friend.",
+      "category": "positive-energy"
+    },
+    {
+      "id": "sp365-363",
+      "day": 363,
+      "arabic": "الضحك لا يحتاج إلى سبب كبير.",
+      "english": "Laughter doesn't need a big reason.",
+      "category": "happiness"
+    },
+    {
+      "id": "sp365-364",
+      "day": 364,
+      "arabic": "أوقفي الإشعارات السلبية، وفعّلي التنبيهات الجميلة.",
+      "english": "Mute negative notifications; turn on the beautiful alerts.",
+      "category": "tech-inspired"
+    },
+    {
+      "id": "sp365-365",
+      "day": 365,
+      "arabic": "مرّ عام كامل، وربما تغيّرت أشياء كثيرة، لكن تذكّري أن بصمتكِ ستبقى دائمًا فريدة، وأنكِ تستحقين كل الطاقة الجميلة التي تمنحينها للعالم.",
+      "english": "Your energy never expires.",
+      "category": "celebration"
+    }
+  ]
+}
